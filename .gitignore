@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 运行期产生的本机数据（包含账号信息，不要提交）
+accounts/
+checkin.log
+stats.json
+status.html
+*.tmp
+*.bak
